@@ -1,0 +1,1094 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>حَسْم — مقارنة الجوالات والتابلتات في السعودية</title>
+<meta name="description" content="مستشار شراء تقني سعودي يشرح لك الفرق بين الجوالات والتابلتات بلغة الناس البسيطة ثم بالأرقام الدقيقة، مع روابط المتاجر المباشرة." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #F3F3F2;
+    --surface: #FFFFFF;
+    --surface-soft: #F7F7F6;
+    --ink: #111113;
+    --ink-2: #4A4A52;
+    --ink-3: #6B6B73;
+    --line: #E4E4E2;
+    --line-strong: #CECECA;
+    --best-bg: #ECFDF5;
+    --best-ink: #065F46;
+    --best-line: #A7F3D0;
+    --warn-bg: #FEF9EC;
+    --warn-ink: #854D0E;
+    --warn-line: #FDE68A;
+    --radius-sm: 8px;
+    --radius-md: 14px;
+    --radius-lg: 20px;
+    --shadow-sm: 0 1px 2px rgba(17,17,19,0.04);
+    --shadow-md: 0 10px 32px rgba(17,17,19,0.07);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+  body {
+    font-family: 'IBM Plex Sans Arabic', 'Inter', system-ui, -apple-system, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.7;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+  html[dir="ltr"] body { font-family: 'Inter', 'IBM Plex Sans Arabic', system-ui, sans-serif; }
+  .tabular { font-variant-numeric: tabular-nums; }
+  button, input { font-family: inherit; }
+
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    background: rgba(243,243,242,0.9);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--line);
+  }
+  .nav-inner {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 12px 18px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .logo { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); }
+  .logo-mark {
+    width: 36px; height: 36px; border-radius: 10px; background: var(--ink); color: #FFF;
+    display: grid; place-items: center; flex-shrink: 0;
+  }
+  .logo-text { display: flex; flex-direction: column; line-height: 1.15; }
+  .logo-text strong { font-size: 17px; font-weight: 700; }
+  .logo-text span { font-size: 11px; color: var(--ink-3); font-weight: 500; }
+
+  .nav-actions { display: flex; align-items: center; gap: 8px; }
+  .nav-btn {
+    min-height: 44px; padding: 0 14px; border-radius: 999px;
+    border: 1px solid var(--line); background: var(--surface); color: var(--ink);
+    font-size: 13.5px; font-weight: 500; display: inline-flex; align-items: center; gap: 7px;
+    cursor: pointer; box-shadow: var(--shadow-sm);
+  }
+  .nav-btn.active { background: var(--ink); color: #FFF; border-color: var(--ink); }
+  .count-dot {
+    background: var(--ink); color: #FFF; font-size: 11px; font-weight: 600;
+    min-width: 19px; height: 19px; padding: 0 5px; border-radius: 999px;
+    display: inline-grid; place-items: center;
+  }
+  .nav-btn.active .count-dot { background: #FFF; color: var(--ink); }
+
+  main { max-width: 1180px; width: 100%; margin: 0 auto; padding: 34px 18px 110px; flex: 1; }
+  .hero { max-width: 780px; margin: 0 auto 26px; text-align: center; }
+  .eyebrow {
+    display: inline-flex; align-items: center; gap: 7px;
+    font-size: 12.5px; font-weight: 500; color: var(--ink-2);
+    background: var(--surface); border: 1px solid var(--line);
+    padding: 5px 13px; border-radius: 999px; margin-bottom: 14px;
+  }
+  .pulse { width: 7px; height: 7px; border-radius: 50%; background: #10B981; }
+  .hero h1 { font-size: clamp(27px, 4.6vw, 44px); font-weight: 700; line-height: 1.28; margin-bottom: 10px; }
+  .hero p { font-size: clamp(14.5px, 2vw, 16.5px); color: var(--ink-2); max-width: 600px; margin: 0 auto; }
+
+  .search-console {
+    max-width: 840px; margin: 0 auto 28px;
+    background: var(--surface); border: 1px solid var(--line);
+    border-radius: var(--radius-lg); padding: 14px; box-shadow: var(--shadow-md);
+  }
+  .search-row {
+    display: flex; align-items: center; gap: 8px;
+    background: var(--surface-soft); border: 1px solid var(--line);
+    border-radius: 13px; padding: 5px 8px 5px 5px;
+  }
+  .search-row:focus-within { background: #FFF; border-color: var(--ink); }
+  .search-icon { width: 34px; height: 34px; display: grid; place-items: center; color: var(--ink-3); flex-shrink: 0; }
+  .search-row input {
+    flex: 1; border: none; background: transparent; font-size: 16px; color: var(--ink);
+    outline: none; min-width: 0; padding: 8px 2px;
+  }
+  .search-submit {
+    min-height: 44px; padding: 0 20px; border-radius: 10px; border: none;
+    background: var(--ink); color: #FFF; font-size: 14.5px; font-weight: 600; cursor: pointer;
+  }
+  .controls-bar {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+    gap: 10px; margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--line);
+  }
+  .segmented {
+    display: inline-flex; background: var(--surface-soft); border: 1px solid var(--line);
+    padding: 3px; border-radius: 10px; gap: 2px;
+  }
+  .seg-btn {
+    min-height: 40px; padding: 0 14px; border-radius: 7px; border: none;
+    background: transparent; color: var(--ink-2); font-size: 13.5px; font-weight: 500; cursor: pointer;
+  }
+  .seg-btn.active { background: var(--surface); color: var(--ink); font-weight: 600; box-shadow: 0 1px 3px rgba(0,0,0,0.08); }
+  .budget-pills { display: flex; flex-wrap: wrap; gap: 6px; }
+  .pill {
+    min-height: 40px; padding: 0 12px; border-radius: 999px;
+    border: 1px solid var(--line); background: transparent; color: var(--ink-2);
+    font-size: 13px; font-weight: 500; cursor: pointer;
+  }
+  .pill.active { background: var(--ink); color: #FFF; border-color: var(--ink); }
+
+  .hint-bar {
+    max-width: 840px; margin: -14px auto 26px; font-size: 13px; color: var(--ink-3);
+    text-align: center;
+  }
+
+  .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 16px; }
+  .section-head h2 { font-size: 19px; font-weight: 700; }
+  .section-head .meta { font-size: 13px; color: var(--ink-3); }
+
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 18px; }
+  .card {
+    background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-md);
+    padding: 16px; display: flex; flex-direction: column; gap: 13px;
+  }
+  .card:hover { border-color: var(--line-strong); box-shadow: var(--shadow-md); }
+
+  .pedestal {
+    background: linear-gradient(180deg, #F8F8F7 0%, #EFEFED 100%);
+    border: 1px solid #EAEAE7; border-radius: 11px; height: 146px;
+    position: relative; display: grid; place-items: center;
+  }
+  .pedestal-top {
+    position: absolute; top: 10px; inset-inline: 10px;
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  .verdict {
+    font-size: 11.5px; font-weight: 600; padding: 3px 10px; border-radius: 999px;
+    background: #FFF; color: var(--ink); border: 1px solid var(--line);
+  }
+  .verdict.best { background: var(--best-bg); color: var(--best-ink); border-color: var(--best-line); }
+  .icon-btn {
+    width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line);
+    background: rgba(255,255,255,0.92); color: var(--ink-2); display: grid; place-items: center; cursor: pointer;
+  }
+  .icon-btn.saved { background: var(--ink); color: #FFF; border-color: var(--ink); }
+
+  .device-cat { font-size: 12px; color: var(--ink-3); font-weight: 500; }
+  .device-title { font-size: 18px; font-weight: 700; line-height: 1.3; margin-top: 2px; }
+  .device-why { font-size: 14px; color: var(--ink-2); margin-top: 4px; }
+
+  .pros-cons-mini {
+    background: var(--surface-soft); border: 1px solid var(--line);
+    border-radius: 10px; padding: 10px 12px; font-size: 12.8px;
+    display: flex; flex-direction: column; gap: 5px;
+  }
+  .pc-good { color: #065F46; }
+  .pc-warn { color: #854D0E; }
+
+  .price-box { border-top: 1px solid var(--line); padding-top: 12px; display: flex; flex-direction: column; gap: 8px; }
+  .price-head { display: flex; justify-content: space-between; align-items: baseline; }
+  .price-label { font-size: 12px; color: var(--ink-3); }
+  .price-val { font-size: 21px; font-weight: 700; }
+  .price-val small { font-size: 13px; font-weight: 500; color: var(--ink-2); }
+
+  .store-list { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+  .store-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 4px;
+    padding: 8px 10px; border-radius: 8px; border: 1px solid var(--line);
+    background: var(--surface-soft); text-decoration: none; color: var(--ink);
+    font-size: 12.5px; min-height: 42px;
+  }
+  .store-row:hover { border-color: var(--ink); background: #FFF; }
+  .store-row.direct { background: #FFFFFF; border-color: #B8B8B3; }
+  .store-row.lowest { border-color: var(--ink); font-weight: 600; }
+  .link-tag {
+    font-size: 10px; padding: 1px 5px; border-radius: 4px; font-weight: 600;
+    background: var(--best-bg); color: var(--best-ink);
+  }
+  .link-tag.search { background: #EFEFED; color: var(--ink-3); }
+
+  .card-actions { display: flex; gap: 8px; margin-top: auto; }
+  .btn-detail {
+    flex: 1; min-height: 44px; border-radius: 9px; border: 1px solid var(--line);
+    background: var(--surface-soft); color: var(--ink); font-size: 13.5px; font-weight: 600; cursor: pointer;
+  }
+  .btn-detail:hover { border-color: var(--ink); background: #FFF; }
+  .compare-toggle {
+    flex: 1; min-height: 44px; border-radius: 9px; border: 1px solid var(--ink);
+    background: transparent; color: var(--ink); font-size: 13.5px; font-weight: 600; cursor: pointer;
+  }
+  .compare-toggle.active { background: var(--ink); color: #FFF; }
+
+  .empty-state {
+    grid-column: 1 / -1; padding: 30px 20px; background: var(--surface);
+    border: 1px solid var(--line); border-radius: var(--radius-md); max-width: 680px; margin: 0 auto; width: 100%;
+  }
+
+  /* Floating Compare Dock */
+  .compare-dock {
+    position: fixed; bottom: 16px; left: 50%; transform: translateX(-50%) translateY(140%);
+    background: var(--ink); color: #FFF; padding: 10px 14px 10px 18px;
+    border-radius: 999px; display: flex; align-items: center; gap: 12px;
+    box-shadow: 0 14px 36px rgba(0,0,0,0.25); z-index: 50;
+    transition: transform 0.22s ease-out; font-size: 13.5px; max-width: calc(100vw - 20px);
+  }
+  .compare-dock.visible { transform: translateX(-50%) translateY(0); }
+  .dock-btn {
+    background: #FFF; color: var(--ink); border: none; padding: 8px 16px; min-height: 38px;
+    border-radius: 999px; font-size: 13px; font-weight: 700; cursor: pointer; white-space: nowrap;
+  }
+  .dock-clear { background: transparent; color: #D4D4D8; border: none; cursor: pointer; font-size: 14px; padding: 6px; }
+
+  /* Full Detail & Comparison Modal */
+  .modal-backdrop {
+    position: fixed; inset: 0; background: rgba(17,17,19,0.52);
+    z-index: 60; display: none; place-items: center; padding: 14px;
+  }
+  .modal-backdrop.open { display: grid; }
+  .modal {
+    background: var(--surface); border-radius: var(--radius-lg);
+    max-width: 980px; width: 100%; max-height: 90vh; overflow: auto;
+    padding: 22px; border: 1px solid var(--line); box-shadow: 0 24px 64px rgba(0,0,0,0.24);
+  }
+  .modal-head {
+    display: flex; justify-content: space-between; align-items: center; gap: 12px;
+    padding-bottom: 12px; border-bottom: 1px solid var(--line); margin-bottom: 16px;
+  }
+  .modal-head h3 { font-size: 20px; font-weight: 700; }
+
+  .verdict-box {
+    background: var(--surface-soft); border: 1px solid var(--line);
+    border-radius: 14px; padding: 16px; margin-bottom: 20px;
+  }
+  .verdict-box h4 { font-size: 15.5px; font-weight: 700; margin-bottom: 8px; }
+  .verdict-item { font-size: 14px; margin-bottom: 6px; line-height: 1.7; }
+
+  .section-divider {
+    font-size: 15px; font-weight: 700; margin: 22px 0 10px;
+    padding: 7px 12px; border-radius: 8px; background: var(--surface-soft);
+    border: 1px solid var(--line);
+  }
+
+  .compare-table { width: 100%; border-collapse: collapse; font-size: 13.5px; line-height: 1.68; }
+  .compare-table th, .compare-table td {
+    padding: 12px; border-bottom: 1px solid var(--line); text-align: start; vertical-align: top;
+    min-width: 170px;
+  }
+  .compare-table th.row-label {
+    min-width: 120px; max-width: 140px; font-weight: 700; color: var(--ink);
+    background: var(--surface-soft); position: sticky; inset-inline-start: 0;
+  }
+  .compare-table thead th { background: var(--ink); color: #FFF; font-weight: 700; font-size: 14.5px; }
+  .compare-table thead th:first-child { background: var(--ink); }
+
+  footer { border-top: 1px solid var(--line); background: var(--surface-soft); padding: 22px 18px; }
+  .foot-inner {
+    max-width: 1180px; margin: 0 auto; display: flex; flex-wrap: wrap;
+    justify-content: space-between; align-items: center; gap: 12px; font-size: 13px; color: var(--ink-3);
+  }
+  .foot-links { display: flex; gap: 16px; align-items: center; }
+  .foot-links a { color: var(--ink-2); text-decoration: none; }
+  .foot-links a:hover { color: var(--ink); text-decoration: underline; }
+
+  @media (max-width: 640px) {
+    main { padding: 22px 12px 110px; }
+    .controls-bar { flex-direction: column; align-items: stretch; }
+    .segmented { width: 100%; }
+    .seg-btn { flex: 1; }
+    .grid { grid-template-columns: 1fr; }
+    .modal { padding: 14px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; animation: none !important; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav-inner">
+    <a href="/" class="logo">
+      <div class="logo-mark" aria-hidden="true">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+      </div>
+      <div class="logo-text">
+        <strong id="brandName">حَسْم</strong>
+        <span id="brandSub">جوالات وتابلتات · السعودية</span>
+      </div>
+    </a>
+    <div class="nav-actions">
+      <button class="nav-btn" type="button" id="savedToggleBtn">
+        <span id="savedLabel">المفضلة</span>
+        <span class="count-dot tabular" id="savedCount">0</span>
+      </button>
+      <button class="nav-btn" type="button" id="langBtn">English</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="eyebrow">
+      <span class="pulse" aria-hidden="true"></span>
+      <span id="eyebrowText">يقارن جرير · أمازون السعودية · نون · إكسترا</span>
+    </div>
+    <h1 id="heroTitle">اختيار الجوال أو التابلت<br/>بدون حيرة ولا دفع زايد.</h1>
+    <p id="heroDesc">اكتب استخدامك أو اسم الجهاز، أو حدد ميزانيتك، ونطلع لك الخلاصة وأقل سعر بالسوق السعودي.</p>
+  </section>
+
+  <form class="search-console" id="searchForm">
+    <div class="search-row">
+      <div class="search-icon" aria-hidden="true">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+      </div>
+      <input id="searchInput" type="search" maxlength="200" placeholder="اكتب اسم الجهاز أو استخدامك (مثال: تصوير، دراسة، بطارية)..." />
+      <button class="search-submit" type="submit" id="searchBtn">احسمها</button>
+    </div>
+    <div class="controls-bar">
+      <div class="segmented" role="tablist">
+        <button class="seg-btn active" type="button" data-cat="all" id="catAll">الكل</button>
+        <button class="seg-btn" type="button" data-cat="phone" id="catPhone">جوالات</button>
+        <button class="seg-btn" type="button" data-cat="tablet" id="catTablet">تابلتات</button>
+      </div>
+      <div class="budget-pills">
+        <button class="pill active" type="button" data-budget="all" id="bAll">كل الميزانيات</button>
+        <button class="pill" type="button" data-budget="low" id="bLow">تحت 1,800 ر.س</button>
+        <button class="pill" type="button" data-budget="mid" id="bMid">1,800 – 3,500</button>
+        <button class="pill" type="button" data-budget="high" id="bHigh">أعلى من 3,500</button>
+      </div>
+    </div>
+  </form>
+
+  <p class="hint-bar" id="hintBar">الشارة الخضراء <b>مباشر</b> تفتح صفحة نفس المنتج بالمتجر مباشرة. اضغط <b>+ قارن</b> على جهازين أو أكثر لفتح المقارنة التفصيلية الكاملة.</p>
+
+  <div class="section-head">
+    <h2 id="listTitle">الأجهزة والترشيحات</h2>
+    <div class="meta tabular" id="listCount">0</div>
+  </div>
+
+  <section class="grid" id="deviceGrid"></section>
+</main>
+
+<div class="compare-dock" id="compareDock">
+  <span id="dockText"></span>
+  <button class="dock-btn" type="button" id="openCompareBtn">افتح المقارنة التفصيلية</button>
+  <button class="dock-clear" type="button" id="clearCompareBtn" aria-label="Clear">✕</button>
+</div>
+
+<div class="modal-backdrop" id="compareModal" role="dialog" aria-modal="true">
+  <div class="modal">
+    <div class="modal-head">
+      <h3 id="modalTitle">المقارنة التفصيلية</h3>
+      <button class="nav-btn" type="button" id="closeModalBtn">إغلاق</button>
+    </div>
+    <div id="compareContent"></div>
+  </div>
+</div>
+
+<footer>
+  <div class="foot-inner">
+    <span id="footNote">حَسْم — مقارنة مستقلة للسوق السعودي. الأسعار المرجعية تُتحقق من صفحة المتجر قبل الدفع.</span>
+    <div class="foot-links">
+      <a href="/privacy" id="privacyLink">سياسة الخصوصية</a>
+      <span>·</span>
+      <a href="https://bytekw.com" target="_blank" rel="noopener" id="creditLink">بايت</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+(() => {
+  'use strict';
+
+  const DEVICES = [
+    {
+      id: 'iphone-16',
+      cat: 'phone',
+      name: 'iPhone 16',
+      storage: '128GB',
+      badgeAr: 'آيفون متكامل للمدى الطويل',
+      badgeEn: 'Long-term balanced iPhone',
+      best: true,
+      price: 3749,
+      budget: 'high',
+      scores: { camera: 9, battery: 8, screen: 7.5, perf: 10 },
+      summaryAr: 'خيار مضمون لـ 4–5 سنين: تصوير فيديو ممتاز، زر كاميرا عملي، ومعالج يعيش طويلاً.',
+      summaryEn: 'A safe 4–5 year pick with top video, handy Camera Control, and flagship speed.',
+      goodAr: 'تصوير فيديو الأفضل للسوشيال + معالج A18 يعيش سنين + يدعم ذكاء آبل.',
+      goodEn: 'Best social video + A18 longevity + Apple Intelligence ready.',
+      warnAr: 'شاشته 60Hz فقط (ما تحس بالنعومة الموجودة في جوالات أندرويد بنفس السعر).',
+      warnEn: 'Only 60Hz refresh rate (less fluid scrolling than similarly priced Androids).',
+      chooseIfAr: 'تبي آيفون حديث يكمل معاك سنوات وتهمك جودة الفيديو بالسناب والتيك توك وسهولة النظام.',
+      chooseIfEn: 'You want a modern iPhone for years, top social video, and simple iOS.',
+      skipIfAr: 'يهمك معدل التحديث العالي (120Hz) أو الزوم البعيد في التصوير.',
+      skipIfEn: 'You care deeply about 120Hz smoothness or long-range optical zoom.',
+      humanAr: {
+        camera: 'ممتاز جداً بالنهار والفيديو والسناب والتيك توك؛ الألوان طبيعية وتركيز سريع. بالليل أداء قوي جداً لكنه يفتقر لعدسة تقريب بعيدة (زوم).',
+        battery: 'تكفيك يوم استخدام طبيعي كامل بدون قلق (تصفح، واتساب، تصوير خفيف)، وتصل تقريباً لـ 50% شحن خلال نصف ساعة بشاحن متوافق.',
+        screen: 'ألوان دقيقة وسطوع قوي يقرأ تحت الشمس بالرياض، وحجمه 6.1" مريح جداً بيد وحدة — لكن ترددها 60Hz يعني أقل سلاسة من شاشات 120Hz.',
+        perf: 'أسرع من أي شي تحتاجه يومياً: يفتح التطبيقات بلحظتها، ممتاز للألعاب الثقيلة والمونتاج الخفيف ويبقى سريع لسنوات.',
+        extras: 'صوت ستيريو قوي ونقي، مقاوم للماء والغبار (IP68)، ومنفذ USB-C. العلبة فيها كابل فقط بدون راس شاحن.'
+      },
+      humanEn: {
+        camera: 'Super reliable daylight & social video with natural tones; great night mode, but no telephoto zoom lens.',
+        battery: 'Comfortable full day of mixed use; charges roughly to 50% in ~30 min with a compatible charger.',
+        screen: 'Sharp, bright outdoors, easy one-handed 6.1" size — limited to 60Hz.',
+        perf: 'Flagship A18 handles heavy games, editing, and years of updates effortlessly.',
+        extras: 'Strong stereo speakers, IP68 water resistance, USB-C. Cable only in box (no brick).'
+      },
+      specsAr: {
+        chip: 'Apple A18',
+        ram: '8GB',
+        screen: '6.1" Super Retina XDR OLED · 60Hz · 1179×2556',
+        cameras: 'خلفية: 48MP رئيسية + 12MP واسعة | أمامية: 12MP',
+        battery: '3561mAh · شحن USB-C + MagSafe',
+        build: 'ألمنيوم + زجاج · IP68 · شريحة نانو + eSIM'
+      },
+      specsEn: {
+        chip: 'Apple A18',
+        ram: '8GB',
+        screen: '6.1" Super Retina XDR OLED · 60Hz · 1179×2556',
+        cameras: 'Rear: 48MP Main + 12MP Ultra Wide | Front: 12MP',
+        battery: '3561mAh · USB-C + MagSafe',
+        build: 'Aluminum & glass · IP68 · Nano-SIM + eSIM'
+      },
+      stores: [
+        { nameAr: 'إكسترا', nameEn: 'eXtra', price: 3749, direct: true, url: 'https://www.extra.com/ar-sa/mobiles-tablets/mobiles/smartphone/apple-iphone-16-5g-6-1-inch-128gb-black/p/100373224' },
+        { nameAr: 'نون', nameEn: 'noon', price: 3799, direct: true, url: 'https://minutes.noon.com/saudi-ar/now-product/Z9B407AECFC14589061E0Z-1/' },
+        { nameAr: 'جرير', nameEn: 'Jarir', price: 3799, direct: true, url: 'https://www.jarir.com/sa-en/apple-iphone-16-smartphones-642512.html' },
+        { nameAr: 'أمازون', nameEn: 'Amazon', price: 0, direct: false, url: 'https://www.amazon.sa/s?k=iPhone+16+128GB' }
+      ]
+    },
+    {
+      id: 'iphone-15',
+      cat: 'phone',
+      name: 'iPhone 15',
+      storage: '128GB',
+      badgeAr: 'أذكى آيفون بالسعر',
+      badgeEn: 'Smartest iPhone value',
+      best: true,
+      price: 3279,
+      budget: 'mid',
+      scores: { camera: 8.5, battery: 7.5, screen: 7.5, perf: 9 },
+      summaryAr: 'يعطيك 90% من تجربة iPhone 16 مع منفذ USB-C والجزيرة التفاعلية ويوفر عليك حدود 470 ريال.',
+      summaryEn: 'Gives you ~90% of the iPhone 16 feel with USB-C and Dynamic Island while saving ~470 SAR.',
+      goodAr: 'كاميرا 48MP ممتازة + USB-C + نفس المقاس والخفة + سعر أهدى من 16.',
+      goodEn: 'Great 48MP camera + USB-C + light 6.1" feel at a lower price.',
+      warnAr: 'لا يدعم ذكاء آبل (Apple Intelligence) وشاشته 60Hz.',
+      warnEn: 'No Apple Intelligence and 60Hz display.',
+      chooseIfAr: 'تبي آيفون ممتاز لتصويرك اليومي والسناب وبسعر أقل من 16 بدون تنازل كبير.',
+      chooseIfEn: 'You want a strong everyday iPhone for less than the 16.',
+      skipIfAr: 'تبغى أحدث ميزات الذكاء الاصطناعي من آبل أو شاشة 120Hz.',
+      skipIfEn: 'You want Apple Intelligence or a 120Hz display.',
+      humanAr: {
+        camera: 'صور حادة جداً (48MP) وألوان مريحة، وتصوير الفيديو ثابت ورائع للسناب والتيك توك. الزوم الرقمي مقبول لمرتين (2x) بدون خراب واضح.',
+        battery: 'تمشي معاك يوم عادي (دوام وتصفح ومكالمات) — لو تلعب أو تصور فيديو طويل بتحتاج تشحنه آخر المساء.',
+        screen: 'ممتازة وتبان بوضوح في الشمس القوية، مسكتها مريحة وخفيفة، وترددها 60Hz.',
+        perf: 'سلس جداً مع كل التطبيقات اليومية والألعاب القوية، وما راح تحس بأي فرق واضح عن 16 في الاستخدام العادي.',
+        extras: 'مقاومة ماء IP68، صوت ستيريو واضح، منفذ USB-C (تشحنه بنفس شاحن أغلب الأجهزة). العلبة كابل فقط.'
+      },
+      humanEn: {
+        camera: 'Crisp 48MP photos, rock-solid video, and clean 2x crop zoom.',
+        battery: 'Gets through a regular day; heavy filming/gaming may need an evening top-up.',
+        screen: 'Bright outdoors, comfortable size, 60Hz refresh rate.',
+        perf: 'Smooth in daily apps and demanding games; close to iPhone 16 in routine use.',
+        extras: 'IP68, stereo speakers, USB-C. Cable only in box.'
+      },
+      specsAr: {
+        chip: 'Apple A16 Bionic',
+        ram: '6GB',
+        screen: '6.1" Super Retina XDR OLED · 60Hz',
+        cameras: 'خلفية: 48MP رئيسية + 12MP واسعة | أمامية: 12MP',
+        battery: 'USB-C · شحن سريع 50% ~30 دقيقة (بشاحن 20W)',
+        build: 'ألمنيوم + زجاج · IP68'
+      },
+      specsEn: {
+        chip: 'Apple A16 Bionic',
+        ram: '6GB',
+        screen: '6.1" Super Retina XDR OLED · 60Hz',
+        cameras: 'Rear: 48MP Main + 12MP Ultra Wide | Front: 12MP',
+        battery: 'USB-C · ~50% in 30 min (20W adapter)',
+        build: 'Aluminum & glass · IP68'
+      },
+      stores: [
+        { nameAr: 'إكسترا', nameEn: 'eXtra', price: 3279, direct: true, url: 'https://www.extra.com/ar-sa/mobiles-tablets/mobiles/smartphone/apple-iphone-15-5g-6-1-inch-128gb-blue/p/100345646' },
+        { nameAr: 'جرير', nameEn: 'Jarir', price: 0, direct: true, url: 'https://www.jarir.com/sa-en/apple-iphone-15-smartphones-623504.html' },
+        { nameAr: 'نون', nameEn: 'noon', price: 0, direct: false, url: 'https://www.noon.com/saudi-ar/search/?q=iPhone+15+128GB' },
+        { nameAr: 'أمازون', nameEn: 'Amazon', price: 0, direct: false, url: 'https://www.amazon.sa/s?k=iPhone+15+128GB' }
+      ]
+    },
+    {
+      id: 'galaxy-s24-ultra',
+      cat: 'phone',
+      name: 'Samsung Galaxy S24 Ultra',
+      storage: '256GB',
+      badgeAr: 'الأقوى بالشاشة والزوم',
+      badgeEn: 'Top screen & zoom',
+      best: false,
+      price: 5399,
+      budget: 'high',
+      scores: { camera: 10, battery: 9, screen: 10, perf: 10 },
+      summaryAr: 'جهاز فئة عليا كامل بدون تنازل: أفضل شاشة مانعة للانعكاس، زوم بعيد حقيقي، وقلم S Pen مدمج.',
+      summaryEn: 'Uncompromised flagship: anti-reflective 120Hz screen, real telephoto zoom, and built-in S Pen.',
+      goodAr: 'شاشة 120Hz مذهلة تحت الشمس + زوم 5x و3x + قلم S Pen + 256GB أساسية.',
+      goodEn: 'Stunning anti-reflective 120Hz display + 3x/5x zoom + S Pen + 256GB base.',
+      warnAr: 'حجمه كبير وثقيل بيد وحدة وسعره الرسمي مرتفع.',
+      warnEn: 'Large/heavy for one-handed use and expensive.',
+      chooseIfAr: 'تصوّر فعاليات أو سفر وتحتاج زوم قوي وشاشة كبيرة واضحة جداً للشغل والألعاب.',
+      chooseIfEn: 'You shoot events/travel with zoom and love a big productivity screen.',
+      skipIfAr: 'تفضل جوال خفيف وصغير يدخل الجيب بالراحة.',
+      skipIfEn: 'You prefer a compact, lightweight phone.',
+      humanAr: {
+        camera: 'أقوى منظومة تصوير بالسفر والملاعب: زوم حقيقي 3x و5x يجيب تفاصيل بعيدة بوضوح ممتاز، وتفاصيل قوية جداً بالليل، وفيديو 4K ممتاز.',
+        battery: 'بطارية ضخمة تكفيك يوم ثقيل كامل (ألعاب، خرائط، تصوير) وأكثر بدون شاحن متنقل.',
+        screen: 'أفضل شاشة بالعرض الحين: كبيرة جداً (6.8")، ناعمة (120Hz)، وطبقة مانعة للانعكاس تخليها واضحة جداً حتى بعز الشمس.',
+        perf: 'معالج Snapdragon 8 Gen 3 خارق — يشغل أي لعبة بأعلى إعدادات ويفتح نافذتين للشغل بدون أي تقطيع.',
+        extras: 'هيكل تيتانيوم، قلم S Pen مدمج بالداخل، مقاومة ماء IP68، 7 سنوات تحديثات أندرويد. العلبة كابل فقط.'
+      },
+      humanEn: {
+        camera: 'Best travel/concert versatility with true 3x & 5x optical zoom and crisp night mode.',
+        battery: 'Huge battery lasts a heavy day of gaming, maps, and filming.',
+        screen: '6.8" 120Hz anti-reflective display stays super readable in direct sunlight.',
+        perf: 'Snapdragon 8 Gen 3 handles max-settings gaming and split-screen work effortlessly.',
+        extras: 'Titanium frame, built-in S Pen, IP68, 7 years of updates. Cable only in box.'
+      },
+      specsAr: {
+        chip: 'Snapdragon 8 Gen 3',
+        ram: '12GB',
+        screen: '6.8" Dynamic AMOLED 2X · 120Hz · 3088×1440',
+        cameras: 'خلفية: 200MP + 50MP (5x) + 10MP (3x) + 12MP واسعة',
+        battery: '5000mAh (قيمة تقديرية 4855mAh) · USB-C',
+        build: 'تيتانيوم · IP68 · قلم S Pen مدمج'
+      },
+      specsEn: {
+        chip: 'Snapdragon 8 Gen 3',
+        ram: '12GB',
+        screen: '6.8" Dynamic AMOLED 2X · 120Hz · 3088×1440',
+        cameras: 'Rear: 200MP + 50MP (5x) + 10MP (3x) + 12MP UW',
+        battery: '5000mAh typical · USB-C',
+        build: 'Titanium · IP68 · Built-in S Pen'
+      },
+      stores: [
+        { nameAr: 'إكسترا', nameEn: 'eXtra', price: 5399, direct: true, url: 'https://www.extra.com/ar-sa/mobiles-tablets/mobiles/smartphone/samsung-galaxy-s24-ultra-5g-6-8-inch-256gb-titanium-violet/p/100355410' },
+        { nameAr: 'أمازون', nameEn: 'Amazon', price: 0, direct: false, url: 'https://www.amazon.sa/s?k=Samsung+Galaxy+S24+Ultra+256GB' },
+        { nameAr: 'نون', nameEn: 'noon', price: 0, direct: false, url: 'https://www.noon.com/saudi-ar/search/?q=Samsung+Galaxy+S24+Ultra+256GB' },
+        { nameAr: 'جرير', nameEn: 'Jarir', price: 0, direct: false, url: 'https://www.jarir.com/sa-ar/catalogsearch/result?search=Galaxy+S24+Ultra+256GB' }
+      ]
+    },
+    {
+      id: 'galaxy-a55',
+      cat: 'phone',
+      name: 'Samsung Galaxy A55 5G',
+      storage: '256GB',
+      badgeAr: 'أفضل صفقة اقتصادية',
+      badgeEn: 'Best value pick',
+      best: true,
+      price: 1699,
+      budget: 'low',
+      scores: { camera: 7.5, battery: 9, screen: 9, perf: 7 },
+      summaryAr: 'يعطيك إحساس جوال غالي: شاشة ناعمة جداً، خامة زجاج وألمنيوم، مقاومة ماء وبطارية تعيش يوم ونص.',
+      summaryEn: 'Feels pricier than it is: fluid 120Hz AMOLED, glass/metal build, IP67, and long battery.',
+      goodAr: 'شاشة 120Hz أنعم من الآيفون العادي + 256GB + بطارية يوم ونص + سعر تحت 1,700.',
+      goodEn: 'Smoother 120Hz screen than base iPhones + 256GB + 1.5-day battery.',
+      warnAr: 'التصوير بالليل والألعاب الثقيلة أقل من الفئة العليا، وشحنه 25W مو الأسرع.',
+      warnEn: 'Night photos and heavy 3D gaming lag flagships; 25W charging.',
+      chooseIfAr: 'ميزانيتك تحت 1,800 ريال وتبي جوال عملي يعيش معاك بشاشة حلوة وبطارية ممتازة.',
+      chooseIfEn: 'You want the most dependable everyday phone under 1,800 SAR.',
+      skipIfAr: 'شغلك كله ألعاب ثقيلة أو تصوير احترافي ليلي.',
+      skipIfEn: 'You game heavily or need flagship night photography.',
+      humanAr: {
+        camera: 'ممتازة بالنهار والصور العائلية والإضاءة الكويسة. بالليل تطلع أضعف شوي من الآيفون وS24 Ultra، وما فيها عدسة زوم مستقلة.',
+        battery: 'من أقوى نقاطه: تكفيك يوم استخدام ثقيل أو يوم ونص استخدام عادي بالراحة.',
+        screen: 'شاشة كبيرة (6.6")، ألوانها مشبعة وناعمة جداً بالتصفح (120Hz) — فرق واضح لو جاي من جوال قديم.',
+        perf: 'سلس للمكالمات، الواتساب، يوتيوب، والتصفح. بالألعاب الثقيلة يشتغل على إعدادات متوسطة بدون مشاكل.',
+        extras: 'مقاومة ماء وغبار IP67، يدعم كرت ذاكرة خارجية، وسعة 256GB ممتازة. العلبة كابل فقط.'
+      },
+      humanEn: {
+        camera: 'Sharp in daylight and good lighting; softer at night with no dedicated zoom lens.',
+        battery: 'One of its strongest traits — easily 1 to 1.5 days.',
+        screen: 'Large 6.6" 120Hz AMOLED feels noticeably smoother than 60Hz phones.',
+        perf: 'Smooth daily apps; moderate settings for heavy 3D games.',
+        extras: 'IP67 water resistance, microSD support, 256GB storage. Cable only in box.'
+      },
+      specsAr: {
+        chip: 'Exynos 1480',
+        ram: '8GB',
+        screen: '6.6" Super AMOLED · 120Hz',
+        cameras: 'خلفية: 50MP + 12MP واسعة + 5MP ماكرو | أمامية: 32MP',
+        battery: '5000mAh · شحن 25W',
+        build: 'إطار ألمنيوم + زجاج · IP67 · 213g'
+      },
+      specsEn: {
+        chip: 'Exynos 1480',
+        ram: '8GB',
+        screen: '6.6" Super AMOLED · 120Hz',
+        cameras: 'Rear: 50MP + 12MP UW + 5MP Macro | Front: 32MP',
+        battery: '5000mAh · 25W charging',
+        build: 'Aluminum frame & glass · IP67 · 213g'
+      },
+      stores: [
+        { nameAr: 'إكسترا', nameEn: 'eXtra', price: 1699, direct: true, url: 'https://www.extra.com/ar-sa/mobiles-tablets/mobiles/smartphone/samsung-galaxy-a55-5g-256-gb-awesome-lilac/p/100361525' },
+        { nameAr: 'أمازون', nameEn: 'Amazon', price: 0, direct: false, url: 'https://www.amazon.sa/s?k=Samsung+Galaxy+A55+5G+256GB' },
+        { nameAr: 'نون', nameEn: 'noon', price: 0, direct: false, url: 'https://www.noon.com/saudi-ar/search/?q=Samsung+Galaxy+A55+5G+256GB' },
+        { nameAr: 'جرير', nameEn: 'Jarir', price: 0, direct: false, url: 'https://www.jarir.com/sa-ar/catalogsearch/result?search=Galaxy+A55+5G+256GB' }
+      ]
+    },
+    {
+      id: 'ipad-10-cell',
+      cat: 'tablet',
+      name: 'iPad (10th Gen) · 5G',
+      storage: '64GB · Wi-Fi + Cellular',
+      badgeAr: 'آيباد دراسة وشريحة',
+      badgeEn: 'Study iPad + 5G',
+      best: false,
+      price: 2749,
+      budget: 'mid',
+      scores: { camera: 6.5, battery: 9, screen: 7.5, perf: 7.5 },
+      summaryAr: 'نسخة الشريحة (5G) من الآيباد العاشر — عملية للمحاضرات والملاحظات بالخارج بدون واي فاي.',
+      summaryEn: 'Cellular 5G iPad 10th Gen for studying and browsing anywhere without Wi-Fi.',
+      goodAr: 'يشتغل بالنت بأي مكان (شريحة) + أفضل تطبيقات دراسة بالمتجر + كاميرا أمامية عرضية.',
+      goodEn: '5G anywhere + best iPadOS study apps + landscape front camera.',
+      warnAr: 'مساحة 64GB صغيرة لو تحفظ ملفات وفيديوهات كثيرة، وسعر نسخة الشريحة أعلى بكثير من Wi-Fi.',
+      warnEn: '64GB fills quickly; cellular model costs much more than Wi-Fi.',
+      chooseIfAr: 'تتنقل كثير وتحتاج آيباد يشتغل بشريحة نت مباشرة للدراسة أو الميدان.',
+      chooseIfEn: 'You need always-connected cellular iPad for study on the move.',
+      skipIfAr: 'استخدامك بالبيت فقط — خذ نسخة Wi-Fi أو شاومي باد 6 وتوفر مبلغ كبير.',
+      skipIfEn: 'You only use Wi-Fi at home — get a Wi-Fi tablet and save money.',
+      humanAr: {
+        camera: 'أهم ميزة فيه إن الكاميرا الأمامية بالعرض — يعني بمكالمات الزوم والتييمز وجهك يطلع بالنص طبيعي.',
+        battery: 'تكفيك يوم جامعة كامل من الصبح للمساء مع ملاحظات ومشاهدة.',
+        screen: '10.9" واضحة وحلوة لقراءة ملفات PDF واليوتيوب، لكنها 60Hz بدون طبقة مضادة للانعكاس.',
+        perf: 'سريع ومرتب لتطبيقات المذاكرة مثل GoodNotes وتقسيم الشاشة.',
+        extras: 'يدعم قلم Apple ومنفذ USB-C. القلم يُباع لحاله.'
+      },
+      humanEn: {
+        camera: 'Landscape front camera keeps you centered in Zoom/Teams calls.',
+        battery: 'Easily covers a full day of classes and notes.',
+        screen: 'Clear 10.9" panel for PDFs and video (60Hz).',
+        perf: 'Smooth for note-taking apps like GoodNotes and split-screen study.',
+        extras: 'Apple Pencil support & USB-C. Pencil sold separately.'
+      },
+      specsAr: {
+        chip: 'Apple A14 Bionic (سداسي النواة)',
+        ram: '4GB',
+        screen: '10.9" Liquid Retina · 2360×1640 · 60Hz',
+        cameras: 'خلفية: 12MP | أمامية: 12MP عرضية',
+        battery: 'USB-C · شريحة + واي فاي',
+        build: 'ألمنيوم · Touch ID بالزر العلوي'
+      },
+      specsEn: {
+        chip: 'Apple A14 Bionic (6-core)',
+        ram: '4GB',
+        screen: '10.9" Liquid Retina · 2360×1640 · 60Hz',
+        cameras: 'Rear: 12MP | Front: 12MP Landscape',
+        battery: 'USB-C · Wi-Fi + Cellular',
+        build: 'Aluminum · Top-button Touch ID'
+      },
+      stores: [
+        { nameAr: 'إكسترا', nameEn: 'eXtra', price: 2749, direct: true, url: 'https://www.extra.com/ar-sa/mobiles-tablets/tablets/ipad/apple-ipad-10th-gen-wi-fi-cellular-10-9-inch-64gb-yellow/p/100316097' },
+        { nameAr: 'جرير', nameEn: 'Jarir', price: 0, direct: false, url: 'https://www.jarir.com/sa-ar/catalogsearch/result?search=iPad+10th+Gen+64GB+Cellular' },
+        { nameAr: 'أمازون', nameEn: 'Amazon', price: 0, direct: false, url: 'https://www.amazon.sa/s?k=iPad+10th+Gen+64GB+Cellular' },
+        { nameAr: 'نون', nameEn: 'noon', price: 0, direct: false, url: 'https://www.noon.com/saudi-ar/search/?q=iPad+10th+Gen+64GB+Cellular' }
+      ]
+    },
+    {
+      id: 'xiaomi-pad-6',
+      cat: 'tablet',
+      name: 'Xiaomi Pad 6',
+      storage: '256GB · Wi-Fi',
+      badgeAr: 'أقوى قيمة تابلت بالسعر',
+      badgeEn: 'Best tablet value',
+      best: true,
+      price: 1599,
+      budget: 'low',
+      scores: { camera: 6, battery: 9, screen: 9.5, perf: 8.5 },
+      summaryAr: 'شاشة 144Hz ومساحة 256GB ضخمة وصوت رائع بسعر 1,599 ريال فقط — ممتاز للأفلام والمذاكرة.',
+      summaryEn: '144Hz display, huge 256GB storage, and strong audio for 1,599 SAR — ideal for media & study.',
+      goodAr: 'شاشة أنعم بكثير من الآيباد + 4 أضعاف المساحة (256GB) + سعر اقتصادي ممتاز.',
+      goodEn: 'Way smoother 144Hz screen + 4x the storage (256GB) + strong price.',
+      warnAr: 'بعض تطبيقات الدراسة والتصميم بالأندرويد أقل ترتيباً من iPadOS، والقلم والكيبورد لحالهم.',
+      warnEn: 'Some Android tablet apps lag iPadOS; pen & keyboard sold separately.',
+      chooseIfAr: 'تبي تابلت للمشاهدة، الألعاب، القراءة، والمذاكرة بأعلى شاشة ومساحة مقابل السعر.',
+      chooseIfEn: 'You want max screen smoothness and storage per riyal for video, gaming, and study.',
+      skipIfAr: 'معتمد كلياً على تطبيقات حصرية للآيباد (مثل Procreate) أو تحتاج شريحة نت.',
+      skipIfEn: 'You rely on iPad-exclusive apps or need built-in cellular.',
+      humanAr: {
+        camera: 'عادية للمستندات والزوم — تكفي الغرض بس ما تشتري تابلت عشان الكاميرا.',
+        battery: 'بطارية ممتازة تشيلك أفلام ومحاضرات لساعات طويلة بدون قلق.',
+        screen: 'أكبر نقطة تفوّق: شاشة 11" بدقة عالية جداً وتردد 144Hz تخلي كل حركة وسكرول ناعمة بشكل ملحوظ.',
+        perf: 'سريع جداً بالدراسة وتعدد النوافذ والألعاب المتوسطة والثقيلة.',
+        extras: '4 سماعات صوتها عالي ونقي، خامة معدنية فخمة، وخدمات قوقل كاملة.'
+      },
+      humanEn: {
+        camera: 'Adequate for calls and scanning documents.',
+        battery: 'Strong marathon battery for video and study sessions.',
+        screen: 'Standout 11" sharp panel at 144Hz feels ultra-fluid.',
+        perf: 'Snappy multitasking and gaming for its price bracket.',
+        extras: 'Quad speakers, metal build, full Google Play services.'
+      },
+      specsAr: {
+        chip: 'Snapdragon 870',
+        ram: '8GB',
+        screen: '11" IPS LCD · 2880×1800 · 144Hz',
+        cameras: 'خلفية: 13MP | أمامية: 8MP',
+        battery: '8840mAh · Wi-Fi فقط',
+        build: 'هيكل معدني · 4 سماعات · USB-C'
+      },
+      specsEn: {
+        chip: 'Snapdragon 870',
+        ram: '8GB',
+        screen: '11" IPS LCD · 2880×1800 · 144Hz',
+        cameras: 'Rear: 13MP | Front: 8MP',
+        battery: '8840mAh · Wi-Fi only',
+        build: 'Metal body · Quad speakers · USB-C'
+      },
+      stores: [
+        { nameAr: 'إكسترا', nameEn: 'eXtra', price: 1599, direct: true, url: 'https://www.extra.com/ar-sa/mobiles-tablets/tablets/android/xiaomi-pad-6-wi-fi-11-inch-256gb-gravity-gray/p/100346891' },
+        { nameAr: 'أمازون', nameEn: 'Amazon', price: 0, direct: false, url: 'https://www.amazon.sa/s?k=Xiaomi+Pad+6+256GB' },
+        { nameAr: 'نون', nameEn: 'noon', price: 0, direct: false, url: 'https://www.noon.com/saudi-ar/search/?q=Xiaomi+Pad+6+256GB' },
+        { nameAr: 'جرير', nameEn: 'Jarir', price: 0, direct: false, url: 'https://www.jarir.com/sa-ar/catalogsearch/result?search=Xiaomi+Pad+6+256GB' }
+      ]
+    }
+  ];
+
+  function esc(str) {
+    return String(str ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+  }
+  function safeUrl(u) { return typeof u === 'string' && u.startsWith('https://') ? u : '#'; }
+  function fmt(n) { return Number(n || 0).toLocaleString('en-US'); }
+
+  function loadSaved() {
+    try {
+      const a = JSON.parse(localStorage.getItem('hasm_saved_v3') || '[]');
+      return Array.isArray(a) ? new Set(a.filter(x => typeof x === 'string')) : new Set();
+    } catch { return new Set(); }
+  }
+  function persistSaved() {
+    try { localStorage.setItem('hasm_saved_v3', JSON.stringify([...state.saved])); } catch {}
+  }
+
+  function deviceSVG(cat) {
+    if (cat === 'tablet') {
+      return '<svg width="148" height="100" viewBox="0 0 166 114" fill="none" aria-hidden="true">' +
+        '<rect x="6" y="6" width="154" height="102" rx="11" fill="#3F4247"/>' +
+        '<rect x="12" y="12" width="142" height="90" rx="6" fill="#FFFFFF"/>' +
+        '<rect x="22" y="24" width="66" height="8" rx="4" fill="#E4E4E2"/>' +
+        '<rect x="22" y="40" width="122" height="24" rx="5" fill="#F3F3F2"/>' +
+        '<rect x="22" y="72" width="58" height="20" rx="5" fill="#EFEFED"/>' +
+        '<rect x="86" y="72" width="58" height="20" rx="5" fill="#18181B" fill-opacity="0.08"/>' +
+        '<circle cx="83" cy="9" r="1.4" fill="#9CA3AF"/></svg>';
+    }
+    return '<svg width="68" height="114" viewBox="0 0 78 128" fill="none" aria-hidden="true">' +
+      '<rect x="6" y="4" width="66" height="120" rx="14" fill="#2B2F33"/>' +
+      '<rect x="10" y="8" width="58" height="112" rx="11" fill="#FFFFFF"/>' +
+      '<rect x="28" y="13" width="22" height="6" rx="3" fill="#2B2F33"/>' +
+      '<rect x="18" y="31" width="42" height="26" rx="6" fill="#F3F3F2"/>' +
+      '<rect x="18" y="64" width="42" height="7" rx="3.5" fill="#E4E4E2"/>' +
+      '<rect x="18" y="76" width="30" height="7" rx="3.5" fill="#EFEFED"/>' +
+      '<rect x="18" y="96" width="42" height="12" rx="6" fill="#18181B"/></svg>';
+  }
+
+  const state = { lang: 'ar', cat: 'all', budget: 'all', query: '', onlySaved: false, isLive: false, devices: DEVICES, saved: loadSaved(), compare: new Set() };
+  const grid = document.getElementById('deviceGrid');
+  const modal = document.getElementById('compareModal');
+
+  function filtered() {
+    if (state.isLive) {
+      return state.devices.filter(d => !state.onlySaved || state.saved.has(d.id));
+    }
+    const q = state.query.trim().toLowerCase();
+    const tokens = q ? q.split(/\s+/).filter(Boolean) : [];
+    return state.devices.filter(d => {
+      if (state.onlySaved && !state.saved.has(d.id)) return false;
+      if (state.cat !== 'all' && d.cat !== state.cat) return false;
+      if (state.budget !== 'all' && d.budget !== state.budget) return false;
+      if (tokens.length) {
+        const catWord = d.cat === 'phone' ? 'جوال جوالات هاتف موبايل phone' : 'تابلت تابلتات ايباد آيباد لوحي tablet ipad';
+        const budWord = d.budget === 'high' ? 'فئة عليا فلاقشيب غالي احترافي flagship' : (d.budget === 'low' ? 'رخيص اقتصادي ميزانية budget' : 'متوسط متوازن mid');
+        const hay = `${d.name} ${catWord} ${budWord} ${d.badgeAr} ${d.summaryAr} ${d.summaryEn} ${d.goodAr} ${d.chooseIfAr} ${JSON.stringify(d.humanAr)} ${JSON.stringify(d.specsAr)}`.toLowerCase();
+        if (!tokens.every(t => hay.includes(t))) return false;
+      }
+      return true;
+    });
+  }
+
+  function render() {
+    const ar = state.lang === 'ar';
+    const list = filtered();
+    document.getElementById('savedCount').textContent = state.saved.size;
+    document.getElementById('listCount').textContent = ar ? `${list.length} أجهزة` : `${list.length} devices`;
+    document.getElementById('savedToggleBtn').classList.toggle('active', state.onlySaved);
+
+    if (!list.length) {
+      const rawQ = state.query.trim();
+      if (state.onlySaved) {
+        grid.innerHTML = `<div class="empty-state" style="text-align:center;">${ar ? 'ما حفظت أي جهاز في المفضلة للحين.' : 'No saved devices yet.'}</div>`;
+      } else if (rawQ) {
+        const enc = encodeURIComponent(rawQ);
+        const ds = [
+          { nAr: 'إكسترا', nEn: 'eXtra', u: `https://www.extra.com/ar-sa/search/?text=${enc}` },
+          { nAr: 'جرير', nEn: 'Jarir', u: `https://www.jarir.com/sa-ar/catalogsearch/result?search=${enc}` },
+          { nAr: 'أمازون', nEn: 'Amazon.sa', u: `https://www.amazon.sa/s?k=${enc}` },
+          { nAr: 'نون', nEn: 'noon', u: `https://www.noon.com/saudi-ar/search/?q=${enc}` }
+        ];
+        grid.innerHTML = `<div class="empty-state">
+          <div style="font-size:12.5px;color:var(--ink-3);margin-bottom:4px;">${ar ? 'غير موجود بالقائمة المفصّلة — افتح البحث عنه مباشرة:' : 'Not in our detailed list — search directly:'}</div>
+          <div style="font-size:19px;font-weight:700;margin-bottom:14px;"><bdi>${esc(rawQ)}</bdi></div>
+          <div class="store-list">${ds.map(s => `<a class="store-row lowest" href="${safeUrl(s.u)}" target="_blank" rel="noopener noreferrer"><span>${esc(ar ? s.nAr : s.nEn)}</span><b>${ar ? 'بحث ↗' : 'Search ↗'}</b></a>`).join('')}</div>
+        </div>`;
+      } else {
+        grid.innerHTML = `<div class="empty-state" style="text-align:center;">${ar ? 'ما لقينا نتائج بهالتصفية.' : 'No matching devices.'}</div>`;
+      }
+    } else {
+      grid.innerHTML = list.map(d => {
+        const isSaved = state.saved.has(d.id);
+        const isComp = state.compare.has(d.id);
+        const cur = ar ? 'ر.س' : 'SAR';
+        const catLabel = d.cat === 'phone' ? (ar ? 'جوال' : 'Phone') : (ar ? 'تابلت' : 'Tablet');
+        return `<article class="card">
+          <div class="pedestal">
+            <div class="pedestal-top">
+              <span class="verdict ${d.best ? 'best' : ''}">${esc(ar ? d.badgeAr : d.badgeEn)}</span>
+              <button class="icon-btn ${isSaved ? 'saved' : ''}" type="button" data-save="${esc(d.id)}" aria-label="${ar ? 'حفظ' : 'Save'}">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="${isSaved ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+              </button>
+            </div>
+            ${deviceSVG(d.cat)}
+          </div>
+          <div>
+            <div class="device-cat">${esc(catLabel)} · <bdi>${esc(d.storage)}</bdi></div>
+            <h3 class="device-title"><bdi>${esc(d.name)}</bdi></h3>
+            <p class="device-why">${esc(ar ? d.summaryAr : d.summaryEn)}</p>
+          </div>
+          <div class="pros-cons-mini">
+            <div class="pc-good"><strong>${ar ? 'ليش يفرق:' : 'Strength:'}</strong> ${esc(ar ? d.goodAr : d.goodEn)}</div>
+            <div class="pc-warn"><strong>${ar ? 'انتبه:' : 'Watch out:'}</strong> ${esc(ar ? d.warnAr : d.warnEn)}</div>
+          </div>
+          <div class="price-box">
+            <div class="price-head">
+              <span class="price-label">${ar ? 'أقل سعر مرصود بصفحة المتجر' : 'Lowest verified store price'}</span>
+              <div class="price-val tabular">${fmt(d.price)} <small>${cur}</small></div>
+            </div>
+            <div class="store-list">
+              ${d.stores.map(st => `
+                <a class="store-row ${st.direct ? 'direct' : ''} ${st.price === d.price && st.price > 0 ? 'lowest' : ''}" href="${safeUrl(st.url)}" target="_blank" rel="noopener noreferrer">
+                  <span>${esc(ar ? st.nameAr : st.nameEn)}</span>
+                  <span style="display:inline-flex;align-items:center;gap:4px;">
+                    ${st.price > 0 ? `<b class="tabular">${fmt(st.price)}</b>` : ''}
+                    <span class="link-tag ${st.direct ? '' : 'search'}">${st.direct ? (ar ? 'مباشر ↗' : 'Direct ↗') : (ar ? 'بحث' : 'Search')}</span>
+                  </span>
+                </a>`).join('')}
+            </div>
+          </div>
+          <div class="card-actions">
+            <button class="btn-detail" type="button" data-detail="${esc(d.id)}">${ar ? 'التفاصيل الكاملة' : 'Full breakdown'}</button>
+            <button class="compare-toggle ${isComp ? 'active' : ''}" type="button" data-comp="${esc(d.id)}">${isComp ? (ar ? '✓ في المقارنة' : '✓ Selected') : (ar ? '+ قارن' : '+ Compare')}</button>
+          </div>
+        </article>`;
+      }).join('');
+    }
+
+    const dock = document.getElementById('compareDock');
+    dock.classList.toggle('visible', state.compare.size > 0);
+    document.getElementById('dockText').textContent = ar
+      ? `${state.compare.size} أجهزة للمقارنة`
+      : `${state.compare.size} selected`;
+  }
+
+  function openModalFor(items, isCompare) {
+    const ar = state.lang === 'ar';
+    document.getElementById('modalTitle').textContent = isCompare
+      ? (ar ? 'المقارنة التفصيلية — بلغة الاستخدام ثم الأرقام' : 'Detailed Comparison — Plain English then Specs')
+      : items[0].name;
+
+    let verdictHtml = '';
+    if (isCompare && items.length >= 2) {
+      const byPrice = [...items].sort((a, b) => a.price - b.price);
+      const cheap = byPrice[0], pricy = byPrice[byPrice.length - 1];
+      const diff = pricy.price - cheap.price;
+      const byCam = [...items].sort((a, b) => b.scores.camera - a.scores.camera)[0];
+      const byBat = [...items].sort((a, b) => b.scores.battery - a.scores.battery)[0];
+      const byScr = [...items].sort((a, b) => b.scores.screen - a.scores.screen)[0];
+
+      verdictHtml = `<div class="verdict-box">
+        <h4>${ar ? 'الخلاصة المباشرة (وش الفرق اللي بيحس فيه المستخدم؟)' : 'Direct Verdict (what you will actually feel)'}</h4>
+        <div class="verdict-item">${ar
+          ? `• <b>الأوفر في جيبك:</b> <bdi>${esc(cheap.name)}</bdi> — يوفّر لك <b class="tabular">${fmt(diff)} ر.س</b> مقارنة بـ <bdi>${esc(pricy.name)}</bdi>.`
+          : `• <b>Best value:</b> <bdi>${esc(cheap.name)}</bdi> saves <b class="tabular">${fmt(diff)} SAR</b> vs <bdi>${esc(pricy.name)}</bdi>.`}</div>
+        <div class="verdict-item">${ar
+          ? `• <b>أفضل للتصوير والفيديو:</b> <bdi>${esc(byCam.name)}</bdi>.`
+          : `• <b>Best camera & video:</b> <bdi>${esc(byCam.name)}</bdi>.`}</div>
+        <div class="verdict-item">${ar
+          ? `• <b>أطول نفس في البطارية:</b> <bdi>${esc(byBat.name)}</bdi>.`
+          : `• <b>Best battery endurance:</b> <bdi>${esc(byBat.name)}</bdi>.`}</div>
+        <div class="verdict-item">${ar
+          ? `• <b>أمتع شاشة بالعين والنعومة:</b> <bdi>${esc(byScr.name)}</bdi>.`
+          : `• <b>Best display experience:</b> <bdi>${esc(byScr.name)}</bdi>.`}</div>
+      </div>`;
+    }
+
+    const humanRows = [
+      [ar ? 'التصوير والكاميرا' : 'Camera & Video', d => esc((ar ? d.humanAr : d.humanEn).camera)],
+      [ar ? 'البطارية والشحن' : 'Battery & Charging', d => esc((ar ? d.humanAr : d.humanEn).battery)],
+      [ar ? 'الشاشة والمسكة' : 'Screen & Feel', d => esc((ar ? d.humanAr : d.humanEn).screen)],
+      [ar ? 'الأداء والألعاب' : 'Speed & Gaming', d => esc((ar ? d.humanAr : d.humanEn).perf)],
+      [ar ? 'الصوت والعلبة' : 'Audio & Extras', d => esc((ar ? d.humanAr : d.humanEn).extras)],
+      [ar ? '✅ اختاره لو كنت' : '✅ Pick it if', d => `<span class="pc-good">${esc(ar ? d.chooseIfAr : d.chooseIfEn)}</span>`],
+      [ar ? '⚠️ تجنّبه لو كنت' : '⚠️ Skip it if', d => `<span class="pc-warn">${esc(ar ? d.skipIfAr : d.skipIfEn)}</span>`]
+    ];
+
+    const specRows = [
+      [ar ? 'المعالج' : 'Chip', d => `<bdi>${esc((ar ? d.specsAr : d.specsEn).chip)}</bdi>`],
+      [ar ? 'الرام (الذاكرة)' : 'RAM', d => `<bdi>${esc((ar ? d.specsAr : d.specsEn).ram)}</bdi>`],
+      [ar ? 'الشاشة' : 'Display', d => `<bdi>${esc((ar ? d.specsAr : d.specsEn).screen)}</bdi>`],
+      [ar ? 'الكاميرات' : 'Cameras', d => esc((ar ? d.specsAr : d.specsEn).cameras)],
+      [ar ? 'البطارية' : 'Battery', d => esc((ar ? d.specsAr : d.specsEn).battery)],
+      [ar ? 'البناء والمقاومة' : 'Build', d => esc((ar ? d.specsAr : d.specsEn).build)],
+      [ar ? 'أفضل رابط متجر' : 'Best store link', d => {
+        const directFirst = d.stores.find(s => s.direct) || d.stores[0];
+        return `<a href="${safeUrl(directFirst.url)}" target="_blank" rel="noopener noreferrer" style="color:var(--ink);font-weight:700;">${esc(ar ? directFirst.nameAr : directFirst.nameEn)} ${directFirst.price > 0 ? '(' + fmt(directFirst.price) + ' ' + (ar ? 'ر.س' : 'SAR') + ')' : ''} ↗</a>`;
+      }]
+    ];
+
+    const makeTable = rows => `<div style="overflow-x:auto;"><table class="compare-table"><thead><tr><th class="row-label"></th>${
+      items.map(d => `<th><bdi>${esc(d.name)}</bdi><br/><small style="font-weight:400;opacity:0.8;" class="tabular">${fmt(d.price)} ${ar ? 'ر.س' : 'SAR'}</small></th>`).join('')
+    }</tr></thead><tbody>${
+      rows.map(([label, fn]) => `<tr><th class="row-label">${esc(label)}</th>${items.map(d => `<td>${fn(d)}</td>`).join('')}</tr>`).join('')
+    }</tbody></table></div>`;
+
+    document.getElementById('compareContent').innerHTML =
+      verdictHtml +
+      `<div class="section-divider">${ar ? 'أولاً: الفرق بلغة الاستخدام اليومي (بدون تعقيد)' : 'First: How they feel in daily use (plain language)'}</div>` +
+      makeTable(humanRows) +
+      `<div class="section-divider">${ar ? 'ثانياً: الأرقام والمواصفات الدقيقة (للي يحب يدقق)' : 'Second: Exact numbers & specs'}</div>` +
+      makeTable(specRows);
+
+    modal.classList.add('open');
+  }
+
+  grid.addEventListener('click', (e) => {
+    const saveBtn = e.target.closest('[data-save]');
+    if (saveBtn) {
+      const id = saveBtn.dataset.save;
+      state.saved.has(id) ? state.saved.delete(id) : state.saved.add(id);
+      persistSaved(); render(); return;
+    }
+    const detailBtn = e.target.closest('[data-detail]');
+    if (detailBtn) {
+      const d = state.devices.find(x => x.id === detailBtn.dataset.detail);
+      if (d) openModalFor([d], false);
+      return;
+    }
+    const compBtn = e.target.closest('[data-comp]');
+    if (compBtn) {
+      const id = compBtn.dataset.comp;
+      if (state.compare.has(id)) state.compare.delete(id);
+      else if (state.compare.size < 4) state.compare.add(id);
+      render();
+    }
+  });
+
+  document.getElementById('openCompareBtn').addEventListener('click', () => {
+    const items = state.devices.filter(d => state.compare.has(d.id));
+    if (items.length) openModalFor(items, true);
+  });
+  document.getElementById('closeModalBtn').addEventListener('click', () => modal.classList.remove('open'));
+  modal.addEventListener('click', (e) => { if (e.target === modal) modal.classList.remove('open'); });
+  document.getElementById('clearCompareBtn').addEventListener('click', () => { state.compare.clear(); render(); });
+
+  async function runLiveSearch() {
+    const ar = state.lang === 'ar';
+    const btn = document.getElementById('searchBtn');
+    const hint = document.getElementById('hintBar');
+    btn.disabled = true;
+    btn.textContent = ar ? 'يبحث…' : 'Searching…';
+    hint.textContent = ar
+      ? `جاري البحث الحي عن «${state.query || 'أفضل الأجهزة'}» في متاجر السعودية…`
+      : `Searching Saudi stores live for "${state.query || 'best picks'}"…`;
+    try {
+      const res = await fetch('/api/search', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ query: state.query, category: state.cat, budget: state.budget, lang: state.lang })
+      });
+      if (res.status === 429) {
+        hint.textContent = ar ? 'طلبات كثيرة بسرعة — انتظر لحظة وجرب ثاني.' : 'Too many requests — wait a moment.';
+        return;
+      }
+      const data = await res.json();
+      if (data.source === 'live' && Array.isArray(data.devices) && data.devices.length) {
+        state.isLive = true;
+        state.devices = data.devices;
+        state.compare.clear();
+        hint.textContent = ar ? 'نتائج بحث حي محدثة الآن من Google Search — تأكد من السعر النهائي بصفحة المتجر.' : 'Live grounded results — confirm final price on the store page.';
+      } else {
+        state.isLive = false;
+        state.devices = DEVICES;
+        hint.textContent = ar ? 'يشتغل بالبيانات المحلية (تأكد من إضافة GEMINI_API_KEY في Render لتفعيل البحث الحي).' : 'Showing local list (add GEMINI_API_KEY on Render to enable live search).';
+      }
+    } catch {
+      state.isLive = false;
+      state.devices = DEVICES;
+    } finally {
+      btn.disabled = false;
+      btn.textContent = ar ? 'احسمها' : 'Search';
+      render();
+    }
+  }
+
+  document.getElementById('searchForm').addEventListener('submit', (e) => {
+    e.preventDefault();
+    state.query = document.getElementById('searchInput').value;
+    state.onlySaved = false;
+    runLiveSearch();
+  });
+  document.getElementById('searchInput').addEventListener('input', (e) => { state.query = e.target.value; if (!state.query.trim()) { state.isLive = false; state.devices = DEVICES; } if (!state.isLive) render(); });
+
+  document.querySelectorAll('.seg-btn').forEach(btn => btn.addEventListener('click', () => {
+    document.querySelectorAll('.seg-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active'); state.cat = btn.dataset.cat; render();
+  }));
+  document.querySelectorAll('.pill').forEach(btn => btn.addEventListener('click', () => {
+    document.querySelectorAll('.pill').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active'); state.budget = btn.dataset.budget; render();
+  }));
+  document.getElementById('savedToggleBtn').addEventListener('click', () => { state.onlySaved = !state.onlySaved; render(); });
+
+  document.getElementById('langBtn').addEventListener('click', () => {
+    state.lang = state.lang === 'ar' ? 'en' : 'ar';
+    const ar = state.lang === 'ar';
+    document.documentElement.lang = state.lang;
+    document.documentElement.dir = ar ? 'rtl' : 'ltr';
+    document.getElementById('langBtn').textContent = ar ? 'English' : 'عربي';
+    document.getElementById('brandName').textContent = ar ? 'حَسْم' : 'Hasm';
+    document.getElementById('brandSub').textContent = ar ? 'جوالات وتابلتات · السعودية' : 'Phones & Tablets · Saudi Arabia';
+    document.getElementById('savedLabel').textContent = ar ? 'المفضلة' : 'Saved';
+    document.getElementById('eyebrowText').textContent = ar ? 'يقارن جرير · أمازون السعودية · نون · إكسترا' : 'Compares Jarir · Amazon.sa · noon · eXtra';
+    document.getElementById('heroTitle').innerHTML = ar ? 'اختيار الجوال أو التابلت<br/>بدون حيرة ولا دفع زايد.' : 'Pick the right phone or tablet<br/>without overpaying.';
+    document.getElementById('heroDesc').textContent = ar ? 'اكتب استخدامك أو اسم الجهاز، أو حدد ميزانيتك، ونطلع لك الخلاصة وأقل سعر بالسوق السعودي.' : 'Search by device or use case, or filter by budget to find the best Saudi deal.';
+    document.getElementById('searchInput').placeholder = ar ? 'اكتب اسم الجهاز أو استخدامك (مثال: تصوير، دراسة، بطارية)...' : 'Search device or use case (camera, study, battery)...';
+    document.getElementById('searchBtn').textContent = ar ? 'احسمها' : 'Search';
+    document.getElementById('catAll').textContent = ar ? 'الكل' : 'All';
+    document.getElementById('catPhone').textContent = ar ? 'جوالات' : 'Phones';
+    document.getElementById('catTablet').textContent = ar ? 'تابلتات' : 'Tablets';
+    document.getElementById('bAll').textContent = ar ? 'كل الميزانيات' : 'Any budget';
+    document.getElementById('bLow').textContent = ar ? 'تحت 1,800 ر.س' : 'Under 1,800';
+    document.getElementById('bMid').textContent = '1,800 – 3,500';
+    document.getElementById('bHigh').textContent = ar ? 'أعلى من 3,500' : 'Over 3,500';
+    document.getElementById('listTitle').textContent = ar ? 'الأجهزة والترشيحات' : 'Devices & Picks';
+    document.getElementById('openCompareBtn').textContent = ar ? 'افتح المقارنة التفصيلية' : 'Open comparison';
+    document.getElementById('closeModalBtn').textContent = ar ? 'إغلاق' : 'Close';
+    document.getElementById('footNote').textContent = ar ? 'حَسْم — مقارنة مستقلة للسوق السعودي. الأسعار المرجعية تُتحقق من صفحة المتجر قبل الدفع.' : 'Hasm — Independent Saudi comparison. Verify final price on the store page.';
+    document.getElementById('privacyLink').textContent = ar ? 'سياسة الخصوصية' : 'Privacy Policy';
+    document.getElementById('creditLink').textContent = ar ? 'بايت' : 'Bytekw';
+    render();
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>
